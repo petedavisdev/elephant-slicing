@@ -29,6 +29,15 @@ function calculateTotalPrice() {
   calculateTotalPriceWithDiscount();
 }
 
+function calculateTotalPriceWithTaxAndDiscount () {
+  const totalPriceWithDiscount = Number(inputs.totalPriceWithDiscount.value) || 0;
+  const taxRate = Number(inputs.taxPercentage.value) || 0;
+  const totalPriceWithDiscountAndTax = totalPriceWithDiscount * (1 + taxRate);
+  inputs.totalPriceWithTaxAndDiscount.value = totalPriceWithDiscountAndTax;
+}
+
 inputs.nItems.addEventListener("input", calculateTotalPrice);
 inputs.pricePerItem.addEventListener("input", calculateTotalPrice);
 inputs.discountPercentage.addEventListener("input", calculateTotalPriceWithDiscount);
+inputs.totalPriceWithDiscount.addEventListener("input", calculateTotalPriceWithTaxAndDiscount);
+inputs.taxPercentage.addEventListener("input", calculateTotalPriceWithTaxAndDiscount);
