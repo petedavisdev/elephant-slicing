@@ -13,14 +13,12 @@ const inputs = {
   ),
 };
 
-// TODO: Calculate subtotal
+function calculateTotalPrice() {
+  const nItems = Number(inputs.nItems.value) || 0;
+  const pricePerItem = Number(inputs.pricePerItem.value) || 0;
 
-// TODO: Calculate subtotal with discount
+  inputs.totalPrice.value = nItems * pricePerItem;
+}
 
-// TODO: Calculate total (with tax and discount)
-
-const values = Object.fromEntries(
-  Object.entries(inputs).map(([key, el]) => [key, el.value]),
-);
-
-console.log(values);
+inputs.nItems.addEventListener("input", calculateTotalPrice);
+inputs.pricePerItem.addEventListener("input", calculateTotalPrice);
