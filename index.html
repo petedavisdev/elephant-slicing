@@ -1,41 +1,43 @@
 <html>
-<head>
+  <head>
     <title>Price calculator</title>
-</head>
-<body>
+    <script src="calculator.js" defer></script>
+  </head>
+  <body>
     <h1>Welcome to the calculator</h1>
 
-    <p>Enter the number of items:</p>
-    <input type="number" id="n-items" disabled>
+    <form id="calculatorForm">
+      <p>Enter the number of items:</p>
+      <input type="number" id="n-items" disabled />
 
-    <p>Enter the price per item:</p>
-    <input type="number" id="price-per-item" disabled>
+      <p>Enter the price per item:</p>
+      <input type="number" id="price-per-item" disabled />
 
-    <p>Enter the discount percentage:</p>
-    <input type="number" id="discount-percentage" disabled>
+      <p>Enter the discount percentage:</p>
+      <input type="number" id="discount-percentage" disabled />
 
-    <p>Select a state:</p>
-    <select id="state" disabled>
+      <p>Select a state:</p>
+      <select id="state" disabled>
         <option value="UT">Utah</option>
         <option value="NV">Nevada</option>
         <option value="TX">Texas</option>
         <option value="AL">Alabama</option>
         <option value="CA">California</option>
-    </select>
+      </select>
 
-    <p>Enter the tax percentage:</p>
-    <input type="number" id="tax-percentage">
+      <p>Enter the tax percentage:</p>
+      <input type="number" id="tax-percentage" />
 
-    <p>Total price:</p>
-    <input type="number" id="total-price">
+      <p>Total price:</p>
+      <input type="number" id="total-price" />
 
-    <p>Total price with tax:</p>
-    <input type="number" id="total-price-with-tax">
+      <p>Total price with tax:</p>
+      <input type="number" id="total-price-with-tax" />
 
-    <p>Total price with tax and discount:</p>
-    <input type="number" id="total-price-with-tax-and-discount">
+      <p>Total price with tax and discount:</p>
+      <input type="number" id="total-price-with-tax-and-discount" />
+    </form>
 
-    <img src="images/manual.png" alt="Manual">
-    
-</body>
+    <img src="images/manual.png" alt="Manual" />
+  </body>
 </html>
