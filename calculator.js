@@ -7,7 +7,7 @@ const inputs = {
   state: document.getElementById("state"),
   taxPercentage: document.getElementById("tax-percentage"),
   totalPrice: document.getElementById("total-price"),
-  totalPriceWithTax: document.getElementById("total-price-with-tax"),
+  totalPriceWithDiscount: document.getElementById("total-price-with-discount"),
   totalPriceWithTaxAndDiscount: document.getElementById(
     "total-price-with-tax-and-discount",
   ),
