@@ -13,6 +13,12 @@ const inputs = {
   ),
 };
 
+// TODO: Calculate subtotal
+
+// TODO: Calculate subtotal with discount
+
+// TODO: Calculate total (with tax and discount)
+
 const values = Object.fromEntries(
   Object.entries(inputs).map(([key, el]) => [key, el.value]),
 );
